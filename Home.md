@@ -2,8 +2,8 @@
 
 This pokerbot plays automatically on Pokerstars and Partypoker
 
-![](www.dickreuter.com/pokerbot1.PNG)
-![](www.dickreuter.com/pokerbot2.PNG)
+![](http://www.dickreuter.com/pokerbot1.PNG)
+![](http://www.dickreuter.com/pokerbot2.PNG)
 
 Setup:
 Download the Pokerstars or Partypoker software and run it in Virtualbox. The Pokerbot needs to be run outside the Virtual Machine to avoid detection.
