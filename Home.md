@@ -34,5 +34,5 @@ The decision is made by the DecisionMaker class in Poker.py. A variety of factor
 * Various other factors, such as behaviour in the previous round are taken into consideration
 
 ### The genetic algorithm
-After a number of hands (usually 250 or more) the genetic algorithm analyses the stacked barplot below. When it finds that calling or betting is too aggressive for certain stages, the parameters for the curve that is used to decide whether to fold, call or bet, are adjusted in strategies.xml.
+After a number of hands (usually 250 or more) the genetic algorithm analyses the stacked barplot below. When it finds that calling or betting is too aggressive for certain stages, the parameters for the curve that is used to decide whether to fold, call or bet, are adjusted in strategies.xml. The below charts show 4 stages: pre-flop, flop, turn and river. Each stage has two bars: $wins and $losses. 
 ![](http://www.dickreuter.com/pokerbot1.PNG)
