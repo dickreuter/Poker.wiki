@@ -4,14 +4,19 @@ This pokerbot plays automatically on Pokerstars and Partypoker
 
 ![](http://www.dickreuter.com/pokerbot2.PNG)
 
-Setup:
+### Setup:
 Download the Pokerstars or Partypoker software and run it in Virtualbox. The Pokerbot needs to be run outside the Virtual Machine to avoid detection.
 
-Dependencies:
+### Dependencies:
 * OpenCV (for image template recognition)
 * Pytesseract (for OCR recognition of names and numbers)
+* Pandas
+* Matplotlib
+* Tkinter (to be replaced with Pyside)
+* Pillow
+* Numpy
 
-Files:
+### Files:
 * Poker.py: Main file containing most of the decision process
 * Captcha_manager.py: If a captcha appears it ends a picture to deathbycaptcha and sends the necessary
 commands to Virtualbox to enter the solved captcha
@@ -22,6 +27,7 @@ commands to Virtualbox to enter the solved captcha
 * Montecarlo_v3.py: Native Python version of montecarlo simulation to calculate winning probabilities
 * Montecarlo_v4.py: Pure matrix Numpy version of the montecarlo simulation to get winning probabilities of given hands (currently under construction)
 
+### The decision making process
 
-The genetic algorithm
+### The genetic algorithm
 ![](http://www.dickreuter.com/pokerbot1.PNG)
