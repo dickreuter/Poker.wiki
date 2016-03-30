@@ -2,7 +2,7 @@
 
 This pokerbot plays automatically on Pokerstars and Partypoker. It works with image recognition, montecarlo simulation and a basic genetic algorithm. The mouse is moved automatically and the bot can play for hours. Captchas in Partypoker are sent to deathbycaptcha which has somebody resolve them usually within 15 seconds.
 
-![](http://www.dickreuter.com/pokerbot2.PNG)
+![](http://www.dickreuter.com/pokerbot1.PNG)
 
 ### Setup:
 Download the Pokerstars or Partypoker software and run it in Virtualbox. The Pokerbot needs to be run outside the Virtual Machine to avoid detection.
