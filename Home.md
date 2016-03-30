@@ -2,7 +2,6 @@
 
 This pokerbot plays automatically on Pokerstars and Partypoker
 
-![](http://www.dickreuter.com/pokerbot1.PNG)
 ![](http://www.dickreuter.com/pokerbot2.PNG)
 
 Setup:
@@ -22,3 +21,7 @@ commands to Virtualbox to enter the solved captcha
 * Log_manager.py: Managing the logging system
 * Montecarlo_v3.py: Native Python version of montecarlo simulation to calculate winning probabilities
 * Montecarlo_v4.py: Pure matrix Numpy version of the montecarlo simulation to get winning probabilities of given hands (currently under construction)
+
+
+The genetic algorithm
+![](http://www.dickreuter.com/pokerbot1.PNG)
