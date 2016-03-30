@@ -28,6 +28,11 @@ commands to Virtualbox to enter the solved captcha
 * Montecarlo_v4.py: Pure matrix Numpy version of the montecarlo simulation to get winning probabilities of given hands (currently under construction)
 
 ### The decision making process
+The decision is made by the DecisionMaker class in Poker.py. A variety of factors are taken into consideration:
+* Equity (winning probability), which is calculated by Montecarlo_v3.py (will be replaced with a faster numpy-only version in Montecarlo_v4.py
+* Equity and miniumum call/bet value need to be on the left of the corresponding curve in order for the bot not to fold
+* Various other factors, such as behaviour in the previous round are taken into consideration
 
 ### The genetic algorithm
+After a number of hands (usually 250 or more) the genetic algorithm analyses the stacked barplot below. When it finds that calling or betting is too aggressive for certain stages, the parameters for the curve that is used to decide whether to fold, call or bet, are adjusted in strategies.xml.
 ![](http://www.dickreuter.com/pokerbot1.PNG)
