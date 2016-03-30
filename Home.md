@@ -1,6 +1,6 @@
 ## Welcome to Nicolas Dickreuter's Python Pokerbot
 
-This pokerbot plays automatically on Pokerstars and Partypoker
+This pokerbot plays automatically on Pokerstars and Partypoker. It works with image recognition, montecarlo simulation, a basic genetic algorithm. The mouse is moved automatically and the bot can potentially play for hours. Captchas in Partypoker are sent to deathbycaptcha which has somebody resolve them usually within 15 seconds.
 
 ![](http://www.dickreuter.com/pokerbot2.PNG)
 
