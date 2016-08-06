@@ -8,12 +8,13 @@ This pokerbot plays automatically on Pokerstars and Partypoker. It works with im
 Download the Pokerstars or Partypoker software and run it in Virtualbox. The Pokerbot needs to be run outside the Virtual Machine to avoid detection.
 
 ### Dependencies (I recommend to use a python 3 Ancaconda distribution)
+* Anaconda3 2.3 32bit: https://repo.continuum.io/archive/Anaconda3-2.3.0-Windows-x86.exe
 * OpenCV (for image template recognition)
 * Pytesseract (for OCR recognition of names and numbers)
 * Tesseract needs to be compiled and installed, or download a compiled version: https://github.com/tesseract-ocr/tesseract/wiki or for Windows https://github.com/tesseract-ocr/tesseract/wiki/Downloads
 * Pandas
 * Matplotlib
-* Tkinter (to be replaced with Pyside)
+* Tkinter (to be replaced with Pyside), currently Tkinter only works with Python 3.4. Therefore you need to download Anaconda 2.3 32bit to get it to work: https://repo.continuum.io/archive/Anaconda3-2.3.0-Windows-x86.exe
 * Pillow
 * Numpy
 
