@@ -14,8 +14,8 @@ Download the Pokerstars or Partypoker software and run it in Virtualbox. The Pok
 * Tesseract needs to be compiled and installed, or download a compiled version: https://github.com/tesseract-ocr/tesseract/wiki or for Windows https://github.com/tesseract-ocr/tesseract/wiki/Downloads
 * Pandas
 * Matplotlib
-* Tkinter (to be replaced with Pyside), currently Tkinter only works with Python 3.4. Therefore you need to download Anaconda 2.3 32bit to get it to work
-* Pillow
+* Tkinter (to be replaced with Qt4)
+* Pillow or PIL
 * Numpy
 
 ### Files:
