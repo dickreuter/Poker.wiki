@@ -6,3 +6,5 @@ The decision is made by the Decision class in decisionmaker1.py. A variety of fa
 * Various other factors, such as behaviour in the previous round are taken into consideration
 
 ![](https://www.dropbox.com/s/zru6jily8elxwqw/strategy_analyser1.jpg?raw=1)
+
+![](https://www.dropbox.com/s/ol0bdsdp0c9d8cq/strategy_analyser_scatter.jpg?raw=1)
