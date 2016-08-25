@@ -3,6 +3,8 @@ Both 32bit and 64bit Python 3.5 will work, but if you run the bot in a virtual m
 
 Required libaries are:
 * OpenCV, you may have to manually install it in downloading http://www.lfd.uci.edu/~gohlke/pythonlibs/#opencv and then pip install filename
-* Pillow
-* Tesseract
+* Pillow or PIL
+* Tesseract:  https://github.com/tesseract-ocr/tesseract/wiki or for Windows https://github.com/tesseract-ocr/tesseract/wiki/Downloads
 * Pytesseract
+
+It is important you put the Poker sofware in a virtual machine otherwise your account will get blocked. You can download virtualbox for free. Install WIndows in it and then download the PartyPoker or PokerStars software in it. Run the bot outside of this virtual machine. As it works with image recognition make sure to not obstruct the view to the Poker software.
