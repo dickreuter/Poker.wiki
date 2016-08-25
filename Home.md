@@ -4,11 +4,6 @@ This pokerbot plays automatically on Pokerstars and Partypoker. It works with im
 
 ![](http://www.dickreuter.com/poker_fullscreen.png)
 
-### The decision making process
-The decision is made by the DecisionMaker class in Poker.py. A variety of factors are taken into consideration:
-* Equity (winning probability), which is calculated by Montecarlo_v3.py (will be replaced with a faster numpy-only version in Montecarlo_v4.py)
-* Equity and minimum call/bet value need to be on the left of the corresponding curve in order for the bot not to fold
-* Various other factors, such as behaviour in the previous round are taken into consideration
 
 ### The genetic algorithm
 ![](http://www.dickreuter.com/poker_charts.png)
