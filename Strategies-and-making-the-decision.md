@@ -4,3 +4,5 @@ The decision is made by the Decision class in decisionmaker1.py. A variety of fa
 * Equity (winning probability), which is calculated by Montecarlo_v3.py (will be replaced with a faster numpy-only version in Montecarlo_v4.py)
 * Equity and minimum call/bet value need to be on the left of the corresponding curve in order for the bot not to fold
 * Various other factors, such as behaviour in the previous round are taken into consideration
+
+![](https://www.dropbox.com/s/zru6jily8elxwqw/strategy_analyser1.jpg?raw=1)
