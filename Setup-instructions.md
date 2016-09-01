@@ -4,6 +4,8 @@ Both 32bit and 64bit Python 3.5 will work, but if you run the bot in a virtual m
 Required libaries are:
 * OpenCV, you may have to manually install it in downloading http://www.lfd.uci.edu/~gohlke/pythonlibs/#opencv and then pip install filename
 * Pillow or PIL
+* pyuserinput
+* lmfit
 * Tesseract:  https://github.com/tesseract-ocr/tesseract/wiki or for Windows https://github.com/tesseract-ocr/tesseract/wiki/Downloads
 * Pytesseract
 
