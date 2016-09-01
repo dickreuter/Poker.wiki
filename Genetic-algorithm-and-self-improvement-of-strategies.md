@@ -7,4 +7,5 @@ When it finds that calling or betting is too aggressive for certain stages, the 
 
 Can can manually run the genetic algorithm and see what recommendations it would make. When you press ok it will be saved and a new strategy will start. Alternatively you can cancel. In the XML file each strategy has a definition after how many hands automatically a new strategy will be created, if the loss exceeds a certain amount.
 
-![](https://www.github.com/dickreuter/Poker/wiki/genetic_algorithm.jpg?raw=1)
+![](https://github.com/dickreuter/Poker/blob/master/wiki/genetic_algorithm.jpg?raw=true)
+
