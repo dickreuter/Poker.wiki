@@ -1,8 +1,8 @@
 The strategies.xml file contains the parameters for the strategies. The current strategy is listed on top under  <CurrentStrategy>...</CurrentStrategy>
 
 Below that there are all past strategies that have been used. The genetic algorithm will copy the last one and make small improvement to it in copying the values to a new one.
-* PreFlopCallPower: 
-* FlopCallPower updated="0.25">7.25</FlopCallPower>
+** PreFlopCallPower: 
+** FlopCallPower updated="0.25">7.25</FlopCallPower>
         <TurnCallPower updated="-0.5">13.5</TurnCallPower>
         <RiverCallPower updated="False">18.0</RiverCallPower>
 
