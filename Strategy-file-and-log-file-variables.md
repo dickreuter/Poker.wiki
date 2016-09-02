@@ -1,32 +1,32 @@
 The strategies.xml file contains the parameters for the strategies. The current strategy is listed on top under  <CurrentStrategy>...</CurrentStrategy>
 
 Below that there are all past strategies that have been used. The genetic algorithm will copy the last one and make small improvement to it in copying the values to a new one.
-** PreFlopCallPower: 
-** FlopCallPower updated="0.25">7.25</FlopCallPower>
-        <TurnCallPower updated="-0.5">13.5</TurnCallPower>
-        <RiverCallPower updated="False">18.0</RiverCallPower>
+* PreFlopCallPower: Curvature of preflop call limit 
+* FlopCallPower: 
+* TurnCallPower
+* RiverCallPower 
 
-        <PreFlopMinCallEquity updated="False">0.6</PreFlopMinCallEquity>
-        <FlopMinCallEquity updated="0.01">0.6</FlopMinCallEquity>
-        <TurnMinCallEquity updated="-0.02">0.53</TurnMinCallEquity>
-        <RiverMinCallEquity updated="False">0.68</RiverMinCallEquity>
-
-
-        <PreFlopBetPower updated="0.5">13.0</PreFlopBetPower>
-        <FlopBetPower updated="False">11.0</FlopBetPower>
-        <TurnBetPower updated="False">11.5</TurnBetPower>
-        <RiverBetPower updated="False">13.0</RiverBetPower>
-
-        <PreFlopMinBetEquity updated="0.02">0.65</PreFlopMinBetEquity>
-        <PreFlopMaxBetEquity updated="False">0.80</PreFlopMaxBetEquity>
-        <FlopMinBetEquity updated="False">0.65</FlopMinBetEquity>
-        <FlopCheckDeceptionMinEquity updated="False">0.85</FlopCheckDeceptionMinEquity>
-        <TurnMinBetEquity updated="False">0.6</TurnMinBetEquity>
-        <RiverMinBetEquity updated="False">0.66</RiverMinBetEquity>
+* PreFlopMinCallEquity: Starting point of the curve for preflop
+* FlopMinCallEquity
+* TurnMinCallEquity
+* RiverMinCallEquity
 
 
-        <CoveredPlayersCallLikelihoodPreFlop updated="False">0.1</CoveredPlayersCallLikelihoodPreFlop>
-        <CoveredPlayersCallLikelihoodFlop updated="False">0.3</CoveredPlayersCallLikelihoodFlop>
+* PreFlopBetPower: Same for betting
+* FlopBetPower 
+* TurnBetPower 
+* RiverBetPower 
+
+* PreFlopMinBetEquity: Starting point of the curve for betting preflop
+* PreFlopMaxBetEquity updated="False">0.80</PreFlopMaxBetEquity>
+* FlopMinBetEquity updated="False">0.65</FlopMinBetEquity>
+* FlopCheckDeceptionMinEquity updated="False">0.85</FlopCheckDeceptionMinEquity>
+* TurnMinBetEquity updated="False">0.6</TurnMinBetEquity>
+* RiverMinBetEquity updated="False">0.66</RiverMinBetEquity>
+
+
+* CoveredPlayersCallLikelihoodPreFlop 
+* CoveredPlayersCallLikelihoodFlop
 
 
         <FlopBluffMinEquity updated="False">0.3</FlopBluffMinEquity>
