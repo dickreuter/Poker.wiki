@@ -28,20 +28,18 @@ Below that there are all past strategies that have been used. The genetic algori
 * CoveredPlayersCallLikelihoodPreFlop 
 * CoveredPlayersCallLikelihoodFlop
 
-
-        <FlopBluffMinEquity updated="False">0.3</FlopBluffMinEquity>
-        <FlopBluff updated="False">0</FlopBluff>
-        <TurnBluffMinEquity updated="False">0.25</TurnBluffMinEquity>
-        <TurnBluff updated="False">1</TurnBluff>
-        <RiverBluffMinEquity updated="False">0.60</RiverBluffMinEquity>
-        <RiverBluff updated="False">1</RiverBluff>
+* FlopBluffMinEquity  
+* FlopBluff: Switches on and off potential bluffing at flop stage
+* TurnBluff: Bluffing at the turn
+* RiverBluffMinEquity: Minimum required equity to bluff at the turn
+* RiverBluff: Switches on and off potential bluffing the the river
 
 
-        <BetPlusInc updated="False">2</BetPlusInc>
+* BetPlusInc: The bot can have the decision the simple 'betting' is not enough, but that it needs to press the '+' a few times. BetPlusInc determines how many times the + sign should be pressed.
 
-        <alwaysCallEquity updated="False">0.985</alwaysCallEquity>
-        <betPotRiverEquity updated="False">0.97</betPotRiverEquity>
-        <betPotRiverEquityMaxBBM updated="False">9</betPotRiverEquityMaxBBM>
+* alwaysCallEquity: Above that values the bot never folds
+* betPotRiverEquity: Above that equity value the bot can bet a full pot
+* betPotRiverEquityMaxBBM: Big blind multipler, below a certain ratio the bot will bet more agressively if betting a pot is an option
 
         <secondRiverBetPotMinEquity updated="False">0.99</secondRiverBetPotMinEquity>
 
@@ -63,10 +61,4 @@ Below that there are all past strategies that have been used. The genetic algori
         <minBullyEquity updated="False">0.50</minBullyEquity>
         <maxBullyEquity updated="False">0.75</maxBullyEquity>
 
-        <pokerSite updated="False">PP</pokerSite>
-
-        <c updated="False">0.4</c>
-
-        <strategyIterationGames updated="False">500</strategyIterationGames>
-        <considerLastGames updated="False">500</considerLastGames>
-        <minimumLossForIteration updated="False">-3</minimumLossForIteration>
+* pokerSite: PP for PartyPoker or PS for Pokerstars
