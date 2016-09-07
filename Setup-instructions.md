@@ -5,10 +5,11 @@ The current version is compatible with Windows and OSX.
 
 Required libaries are:
 * OpenCV, you may have to manually install it in downloading http://www.lfd.uci.edu/~gohlke/pythonlibs/#opencv and then pip install filename
-* Pillow or PIL
-* pyuserinput
-* lmfit
+* Pillow or PIL (for screenshots)
+* pyuserinput (maybe you have to manually install pymouse in the site packages, bue use latest version from pyuserinput)
+* lmfit (for curve fitting)
 * Tesseract:  https://github.com/tesseract-ocr/tesseract/wiki or for Windows https://github.com/tesseract-ocr/tesseract/wiki/Downloads
-* Pytesseract
+* Pytesseract (wrapper for tesseract)
+* pymongo (to store the data)
 
 It is important you put the Poker sofware in a virtual machine otherwise your account will get blocked. You can download virtualbox for free. Install WIndows in it and then download the PartyPoker or PokerStars software in it. Run the bot outside of this virtual machine. As it works with image recognition make sure to not obstruct the view to the Poker software.
