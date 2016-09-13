@@ -4,4 +4,4 @@ This pokerbot plays automatically on Pokerstars and Partypoker. It works with im
 
 ![](https://github.com/dickreuter/Poker/blob/master/wiki/fullscreen1.png?raw=True)
 
-Further information can be found on the other pages of this wiki, which will give you an overview on how this bot works.
+Further information can be found on the other pages of this wiki, which will give you an overview on how this bot works and how you can contribute to make it better.
