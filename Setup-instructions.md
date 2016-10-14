@@ -8,8 +8,8 @@ The current version is compatible with Windows but it should mostly also run on 
 Required libaries are:
 * OpenCV, you may have to manually install it in downloading http://www.lfd.uci.edu/~gohlke/pythonlibs/#opencv and then pip install filename
 * PIL (for screenshots)
-* pyuserinput use this fork: https://github.com/dickreuter/PyUserInput1
 * Pyhook from http://www.lfd.uci.edu/~gohlke/pythonlibs/
+* pyuserinput use this fork: https://github.com/dickreuter/PyUserInput1
 * lmfit (for curve fitting)
 * Tesseract:  https://github.com/tesseract-ocr/tesseract/wiki or for Windows https://github.com/tesseract-ocr/tesseract/wiki/Downloads
 * Pytesseract (wrapper for tesseract)
