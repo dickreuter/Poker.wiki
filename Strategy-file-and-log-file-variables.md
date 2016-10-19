@@ -1,7 +1,7 @@
 The strategies.xml file contains the parameters for the strategies. The current strategy is listed on top under  <CurrentStrategy>...</CurrentStrategy>
 
 Below that there are all past strategies that have been used. The genetic algorithm will copy the last one and make small improvement to it in copying the values to a new one.
- *  "FlopBluffMaxEquity": 100,
+*              "FlopBluffMaxEquity": 100,
 *             "TurnBluffMaxEquity": 100,
 *             "RiverBluffMaxEquity": 100,
 *             "max_abs_fundchange": 100,
