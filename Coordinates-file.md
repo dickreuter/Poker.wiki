@@ -1,0 +1,1 @@
+get_other_player_pots: Needs to start with the player after the bot and move clockwise forward
