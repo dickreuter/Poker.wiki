@@ -1,11 +1,11 @@
 If you just want to run the bot, please download the binaries from here: https://sourceforge.net/projects/partypoker-pokerstars-pokerbot/
 
 If you want the python version, install anaconda from here: https://www.continuum.io/downloads
-Both 32bit and 64bit Python 3.5 will work, but if you run the bot in a virtual machine, you may need to use a 32bit anaconda. If you just run the pokersoftware in a virtual machine, you can take the 64bit. But then you can't use your computer while the bot plays as it will move your mouse around.
+Both 32bit and 64bit Python 3.5 will work, but if you run the bot in a virtual machine, you may need to use a 32bit anaconda. If you just run the poker software in a virtual machine, you can take the 64bit. But then you can't use your computer while the bot plays as it will move your mouse around.
 
 The current version is compatible with Windows but it should mostly also run on a mac (you're welcome to try and improve).
 
-Required libaries are:
+Required libraries are:
 * OpenCV, you may have to manually install it in downloading http://www.lfd.uci.edu/~gohlke/pythonlibs/#opencv and then pip install filename
 * PIL (for screenshots)
 * Pyhook from http://www.lfd.uci.edu/~gohlke/pythonlibs/
@@ -16,4 +16,4 @@ Required libaries are:
 * pymongo (to store the data)
 * pyvbox
 
-It is important you put the Poker sofware in a virtual machine otherwise your account will get blocked. You can download virtualbox for free. Install WIndows in it and then download the PartyPoker or PokerStars software in it. Run the bot outside of this virtual machine. As it works with image recognition make sure to not obstruct the view to the Poker software.
+It is important you put the Poker software in a virtual machine otherwise your account will get blocked. You can download virtualbox for free. Install Windows in it and then download the PartyPoker or PokerStars software in it. Run the bot outside of this virtual machine. As it works with image recognition make sure to not obstruct the view to the Poker software.
