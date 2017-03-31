@@ -3,6 +3,13 @@
 * **get_dealer_position**: This one goes counter clockwise and starts with 3 players before the bot, which is the player that is the dealer when the bot is UTG. The second entry is the dealer position when the bot is UTG+1
 
 **Mouse Mover**
-* **BetPlus**: This on
-* **Bet Bluff**: This on
+The mouse mover describes where the mouse needs to move to when action is taken. Please note that it is randomized. The system works as follows:
+[1,0,419,493,100,35]
+means
+[repetition, delay in secs, x1,y1,width,height]
+
+Each mouse action can have several buttons, for example bet plus means it fist presses the plus button several times and then goes on to press raise.
+
+* **BetPlus**:[[3, 0.3, 673, 465, 30, 10],[1,0, 675, 492, 100, 31]]. This means, press the plus button 3 times, wait for 0.3 seconds and then move on to press the raise button once.
+* **Bet Bluff**: This will be the same as the raise button (bet)
 * **Call2**: All in call button, is where usually the raise button is in pokerstars
