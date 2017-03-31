@@ -7,7 +7,7 @@
 The mouse mover describes where the mouse needs to move to when action is taken. Please note that it is randomized. The system works as follows:
 \[1,0,419,493,100,35\]
 means
-> [repetition, delay in secs, x1,y1,width,height]
+<source>[repetition, delay in secs, x1,y1,width,height]</source>
 
 Each mouse action can have several buttons, for example bet plus means it fist presses the plus button several times and then goes on to press raise.
 
