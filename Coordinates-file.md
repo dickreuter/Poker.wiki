@@ -4,7 +4,7 @@
 
 **Mouse Mover**
 The mouse mover describes where the mouse needs to move to when action is taken. Please note that it is randomized. The system works as follows:
-[1,0,419,493,100,35]
+\[1,0,419,493,100,35\]
 means
 [repetition, delay in secs, x1,y1,width,height]
 
