@@ -10,6 +10,6 @@ means
 
 Each mouse action can have several buttons, for example bet plus means it fist presses the plus button several times and then goes on to press raise.
 
-* **BetPlus**:[[3, 0.3, 673, 465, 30, 10],[1,0, 675, 492, 100, 31]]. This means, press the plus button 3 times, wait for 0.3 seconds and then move on to press the raise button once.
+* **BetPlus**:\[[3, 0.3, 673, 465, 30, 10\],\[1,0, 675, 492, 100, 31\]]. This means, press the plus button 3 times, wait for 0.3 seconds and then move on to press the raise button once.
 * **Bet Bluff**: This will be the same as the raise button (bet)
 * **Call2**: All in call button, is where usually the raise button is in pokerstars
