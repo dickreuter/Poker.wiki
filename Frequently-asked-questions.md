@@ -19,7 +19,7 @@
 ### How can we fix things?
 * Your help is wanted. Please see how you can contribute. Here a few suggestions: [Open projects](https://github.com/dickreuter/Poker/projects) 
 
-I suggest like this: ![](https://github.com/dickreuter/Poker/blob/master/wiki/fullscreen1.png?raw=True)
+I suggest like this: ![](https://github.com/dickreuter/Poker/blob/master/wiki/bot1.png?raw=True)
 
 ### Still having problems?
 * Check the log file. In the folder where you installed the pokerbot, there is a subfolder with the log files in /log. There are also screenshots in /log/screenshots that may be able to help debug the problem. Please contact me on google hangout under dickreuter@gmail.com.
