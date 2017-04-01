@@ -12,7 +12,7 @@ For a start please make sure of the following:
 Please contact me on google hangout under dickreuter@gmail.com if you want to contribute to the project. Here a few suggestions of what you could do: [Open projects](https://github.com/dickreuter/Poker/projects) 
 
 If you want the python version, install anaconda from here: https://www.continuum.io/downloads
-Both 32bit and 64bit Python 3.5 will work, but if you run the bot in a virtual machine, you may need to use a 32bit anaconda. If you just run the poker software in a virtual machine, you can take the 64bit. But then you can't use your computer while the bot plays as it will move your mouse around.
+Both 32bit and 64bit Python 3.5 will work, but if you run the bot in a virtual machine, you may need to use a 32bit anaconda. If you just run the poker software in a virtual machine, you can take the 64bit. But then you can't use your computer while the bot plays as it will move your mouse around (unless you use the new vbox interface, which directly accesses the mouse in the vbox).
 
 The current version is compatible with Windows but it should mostly also run on a mac (you're welcome to try and improve).
 
