@@ -15,8 +15,9 @@
 ### The bot does not recognize the table and doesn't act
 * Make sure everything looks exactly like in the picture below. The buttons need to look exactly like this and it needs to be in English and not scaled. Colours need to be standard.
 
-### How does the setup have to look like?
-* I suggest like this: ![](https://github.com/dickreuter/Poker/blob/master/wiki/fullscreen1.png?raw=True)
+### How can we fix thing?
+* Your help is wanted. Please see how you can contribute. Here a few suggestions: [Open projects](https://github.com/dickreuter/Poker/projects)* I suggest like this: ![](https://github.com/dickreuter/Poker/blob/master/wiki/fullscreen1.png?raw=True)
 
 ### Still having problems?
 * Check the log file. In the folder where you installed the pokerbot, there is a subfolder with the log files in /log. There are also screenshots in /log/screenshots that may be able to help debug the problem. Please contact me on google hangout under dickreuter@gmail.com.
+
