@@ -1,14 +1,14 @@
-**Why is the bot not working?**
+### Why is the bot not working?
 * It only works on windows currently
 * It only works with fast forward games with real money on pokerstars. Use the MacNaught talble
 * The poker table window has to be fully visible and cannot be scaled, otherwise it won't be detected properly
 
-**What about Pokerstars?**
+### What about Pokerstars?
 * Almost ready. Check the wiki how you can help
 
-**Errors related to the virtual machine**
+### Errors related to the virtual machine
 * Go to setup and choose direct mouse control.
 
-**Do I need to use a virtual machine**
+### Do I need to use a virtual machine?
 * Yes you do, otherwise you will be blocked and you account will be frozen within minutes
 
