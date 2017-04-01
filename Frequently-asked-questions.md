@@ -12,3 +12,5 @@
 ### Do I need to use a virtual machine?
 * Yes you do, otherwise you will be blocked and you account will be frozen within minutes
 
+### How does the setup have to look like?
+* I suggest like this: ![](https://github.com/dickreuter/Poker/blob/master/wiki/fullscreen1.png?raw=True)
