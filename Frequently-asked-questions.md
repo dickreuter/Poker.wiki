@@ -1,16 +1,16 @@
 ### Why is the bot not working?
 * It only works on windows currently
-* It only works with fast forward games with real money on pokerstars. Use the MacNaught talble
+* It only works with fast forward games with real money on PartyPoker. Use the Supersonic talble for Partypoker or McNaught table in Pokerstars
 * The poker table window has to be fully visible and cannot be scaled, otherwise it won't be detected properly
 
 ### What about Pokerstars?
-* Almost ready. Check the wiki how you can help
+* Almost ready. Check the wiki how you can help.
 
 ### Errors related to the virtual machine
 * Go to setup and choose direct mouse control.
 
 ### Do I need to use a virtual machine?
-* Yes you do, otherwise you will be blocked and you account will be frozen within minutes
+* Yes you do, otherwise you will be blocked and your account will be frozen within minutes.
 
 ### How does the setup have to look like?
 * I suggest like this: ![](https://github.com/dickreuter/Poker/blob/master/wiki/fullscreen1.png?raw=True)
