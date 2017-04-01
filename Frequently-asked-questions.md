@@ -10,12 +10,12 @@
 * Go to setup and choose direct mouse control.
 
 ### Do I need to use a virtual machine?
-* Yes you do, otherwise you will be blocked and your account will be frozen within minutes.
+* For Pokerstars you definitely do, otherwise you will be blocked and your account will be frozen within minutes. For Partypoker I'm not sure. But it's probably a good idea.
 
 ### The bot does not recognize the table and doesn't act
 * Make sure everything looks exactly like in the picture below. The buttons need to look exactly like this and it needs to be in English and not scaled. Colours need to be standard.
 
-### How can we fix thing?
+### How can we fix things?
 * Your help is wanted. Please see how you can contribute. Here a few suggestions: [Open projects](https://github.com/dickreuter/Poker/projects) 
 
 I suggest like this: ![](https://github.com/dickreuter/Poker/blob/master/wiki/fullscreen1.png?raw=True)
