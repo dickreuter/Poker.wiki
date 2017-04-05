@@ -5,4 +5,4 @@
 5. Create a new branch, check it out and start working. 
 6. Commit and push 
 7. Continue to work
-8. When ready to share it with me and ask for it to be integrated, create a pull request
+8. When ready to share it with me and ask for it to be integrated, create a pull request. Before doing that you will need to rebase your branch on the upstream/master. This can be done from tortoisegit 
