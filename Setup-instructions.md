@@ -21,7 +21,7 @@ Required libraries are:
 * PIL (for screenshots)
 * Pyhook from http://www.lfd.uci.edu/~gohlke/pythonlibs/
 * lmfit (for curve fitting)
-* Tesseract:  https://github.com/tesseract-ocr/tesseract/wiki or for Windows https://github.com/tesseract-ocr/tesseract/wiki/Downloads
+* Tesseract:  https://github.com/tesseract-ocr/tesseract/wiki or for Windows https://github.com/tesseract-ocr/tesseract/wiki/Downloads. Make sure to add tesseract to your windows environment path variable
 * Pytesseract (wrapper for tesseract)
 * pymongo (to store the data)
 * pyvbox
