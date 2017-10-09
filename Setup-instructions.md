@@ -13,7 +13,7 @@ Please contact me on google hangout under dickreuter@gmail.com if you want to co
 
 If you want the python version, install anaconda from here: https://www.continuum.io/downloads
 Then create a virtual environment:
-conda env create -f environment.yml
+`conda env create -f environment.yml`
 
 The current version is compatible with Windows but it should mostly also run on a mac (you're welcome to try and improve).
 
