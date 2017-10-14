@@ -11,10 +11,10 @@ For a start please make sure of the following:
 
 Please contact me on google hangout under dickreuter@gmail.com if you want to contribute to the project. Here a few suggestions of what you could do: [Open projects](https://github.com/dickreuter/Poker/projects) 
 
-If you want the python version, install anaconda from here: https://www.continuum.io/downloads
-Then create a virtual environment:
-`conda env create -f environment.yml`
+If you want the python version, install 64 bit anaconda3 from here: https://www.continuum.io/downloads
+Then create a virtual environment with the environment.yml file that is included in this git repo:
+`conda env create -f environment.yml -n poker_venv`
 
-The current version is compatible with Windows but it should mostly also run on a mac (you're welcome to try and improve).
+The current version is compatible with Windows. Make sure that you don't use any dpi scaling, Otherwise the tables won't be recognized. 
 
 It is important you put the Poker software in a virtual machine otherwise your account will get blocked. You can download virtualbox for free. Install Windows in it and then download the PartyPoker or PokerStars software in it. Run the bot outside of this virtual machine. As it works with image recognition make sure to not obstruct the view to the Poker software.
