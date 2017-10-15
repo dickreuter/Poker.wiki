@@ -4,6 +4,8 @@ This pokerbot plays automatically on Pokerstars and Partypoker. It works with im
 
 You are welcome to contribute to this project in any shape or form (improving the software, doing data analysis, improving the GUI (based on Qt5 designer)). You can create an anaconda virtual environment with the conda env create -f environment.yml -n poker_venv.
 
+The bot has currently been tested with partypoker Supersonic3 table and should also work with 6 player zoom poker on pokerstars. Fake money tables are not supported.
+
 For a start please read the [setup instructions](https://github.com/dickreuter/Poker/wiki/Setup-instructions).
 
 ![](https://github.com/dickreuter/Poker/blob/master/wiki/fullscreen1.png?raw=True)
