@@ -1,6 +1,6 @@
 ### Why is the bot not working?
 * It only works on windows currently
-* It only works with fast forward games with real money on PartyPoker. Use the Supersonic table for Partypoker or McNaught table in Pokerstars
+* It only works with fast forward games with real money on PartyPoker. Use the Supersonic3 table for Partypoker or McNaught table in Pokerstars
 * The poker table window has to be fully visible and cannot be scaled, otherwise it won't be detected properly
 * In Partypoker, when you open the table, choose table options and then choose **back to default size** to make sure the table is in default size.
 
