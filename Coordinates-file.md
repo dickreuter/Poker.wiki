@@ -19,7 +19,7 @@ Each mouse action can have several buttons, for example bet plus means it fist p
 
 In case of a poker software update, the elements positions would move on screen, you can help the scraper to find accurate image elements bounds:
 
-**Before taking screenshots of virtual machine, be sure to [setup the poker software](http://google.com) correctly**
+**Before taking screenshots of virtual machine, be sure to [setup the poker software](https://github.com/dickreuter/Poker/wiki/Setup-instructions) correctly**
 
 #### 1) Extract the coordinates to SVG files
 
