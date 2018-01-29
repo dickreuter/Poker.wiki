@@ -18,3 +18,5 @@ Then create a virtual environment with the environment.yml file that is included
 The current version is compatible with Windows. Make sure that you don't use any dpi scaling, Otherwise the tables won't be recognized. 
 
 It is important you put the Poker software in a virtual machine otherwise your account will get blocked. You can download virtualbox for free. Install Windows in it and then download the PartyPoker or PokerStars software in it. Run the bot outside of this virtual machine. As it works with image recognition make sure to not obstruct the view to the Poker software.
+
+> If you unluckily resized your pokerstar table window, here is a beautiful [background](https://github.com/dickreuter/Poker/raw/master/wiki/VM_background_1280_720.png?raw=True) you can set as your virtual machine background, all you have to do then is to resize the VM screen to [1280,720] move the poker table window over the footprint, start the pokerbot
