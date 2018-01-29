@@ -14,3 +14,48 @@ Each mouse action can have several buttons, for example bet plus means it fist p
 * **BetPlus**:\[\[3, 0.3, 673, 465, 30, 10\],\[1,0, 675, 492, 100, 31\]\]. This means, press the plus button 3 times (with the top left coordinates of the button, and then how wide and high the button is for the randomization, wait for 0.3 seconds and then move on to press the raise button once.
 * **Bet Bluff**: This will be the same as the raise button (bet)
 * **Call2**: All in call button, is where usually the raise button is in pokerstars
+
+## edit coordinates
+
+In case of a poker software update, the elements positions would move on screen, you can help the scraper to find accurate image elements bounds:
+
+**Before taking screenshots of virtual machine, be sure to [setup the poker software](http://google.com) correctly**
+
+#### 1) Extract the coordinates to SVG files
+
+- go to table folder
+
+```sh
+cd /Poker/poker/tables
+```
+
+- take a screenshot of your VM with the poker software (the image needs its top left corner to be [guessable](http://google.com) by the scraper)
+
+- save it to ```/Poker/poker/tables/backgrounds/{TABLE_NAME}.png``` where TABLE_NAME depends on the table you want to edit (PS2, PS, SN, PP)
+
+- Extract the coordinates from the file :
+
+```sh
+python 1-create_svg_from_coordinates.py
+```
+
+#### 2) edit the coordinates
+
+- edit the coordinates file(s) created in `/Poker/poker/tables/templates/*.svg` with [inkscape](https://inkscape.org/fr/release/)
+
+> You can then move and scale the squares&text groups in inkscape.
+	You will want to change the image in background in order to locate all the elements. Hit `Edit -> xml editor` in inkscape. In the xml view, click on the group with `id="background"`, edit the `xlink:href` value and set it to your background image path.
+
+- Save the edited coordinates back to the coordinates.json file
+
+```sh
+python 2-save_svg_back_to_coordinates.py
+```
+
+#### 3) test the scraper results
+
+- watch the zones extracted by the scraper and the guesses, if incorrect, go to step 2
+
+```sh
+python 3-scrapingTester.py
+```
