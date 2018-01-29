@@ -29,11 +29,11 @@ In case of a poker software update, the elements positions would move on screen,
 cd /Poker/poker/tables
 ```
 
-- take a screenshot of your VM with the poker software (the image needs its top left corner to be [guessable](http://google.com) by the scraper)
+- take a screenshot of your VM with the poker software (you can find some in your poker/log/screenshots folder), the shot needs its [top left corner](https://github.com/dickreuter/Poker/blob/master/poker/pics/PS/topleft.png?raw=true) to be guessable by the scraper (ie the software logs " - table - DEBUG - Top left corner found"))
 
 - save it to ```/Poker/poker/tables/backgrounds/{TABLE_NAME}.png``` where TABLE_NAME depends on the table you want to edit (PS2, PS, SN, PP)
 
-- Extract the coordinates from the file :
+- Transform the `coordinates.json` into svg files :
 
 ```sh
 python 1-create_svg_from_coordinates.py
@@ -43,19 +43,19 @@ python 1-create_svg_from_coordinates.py
 
 - edit the coordinates file(s) created in `/Poker/poker/tables/templates/*.svg` with [inkscape](https://inkscape.org/fr/release/)
 
-> You can then move and scale the squares&text groups in inkscape.
-	You will want to change the image in background in order to locate all the elements. Hit `Edit -> xml editor` in inkscape. In the xml view, click on the group with `id="background"`, edit the `xlink:href` value and set it to your background image path.
-
-- Save the edited coordinates back to the coordinates.json file
-
-```sh
-python 2-save_svg_back_to_coordinates.py
-```
-
+- You can then move and scale the element groups of the svg files with inkscape, it doesn't matter if the text is also scaled.
+>You may want to change the image in background in order to visualize all the elements. Hit `Edit -> xml editor` in inkscape. In the xml view, click on the group with `id="background"`, edit the `xlink:href` value and set it to your background image path.
+ 
 #### 3) test the scraper results
-
-- watch the zones extracted by the scraper and the guesses, if incorrect, go to step 2
 
 ```sh
 python 3-scrapingTester.py
+```
+- If the zones extracted by the scraper are incorrect, move the stuff again in the .svg files
+
+
+#### 4) Save the edited coordinates back to the `coordinates.json` file
+
+```sh
+python 2-save_svg_back_to_coordinates.py
 ```
