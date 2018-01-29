@@ -15,7 +15,7 @@ Each mouse action can have several buttons, for example bet plus means it fist p
 * **Bet Bluff**: This will be the same as the raise button (bet)
 * **Call2**: All in call button, is where usually the raise button is in pokerstars
 
-## edit coordinates
+## edit or fix the coordinates
 
 In case of a poker software update, the elements positions would move on screen, you can help the scraper to find accurate image elements bounds:
 
