@@ -29,7 +29,7 @@ In case of a poker software update, the elements positions would move on screen,
 cd /Poker/poker/tables
 ```
 
-- take a screenshot of your VM with the poker software (you can find some in your poker/log/screenshots folder), the shot needs its [top left corner](https://github.com/dickreuter/Poker/blob/master/poker/pics/PS/topleft.png?raw=true) to be guessable by the scraper (ie the software logs " - table - DEBUG - Top left corner found"))
+- take a screenshot of your VM with the poker software (you can find some in your poker/log/screenshots folder), the shot needs its [top left corner](https://github.com/dickreuter/Poker/blob/master/poker/pics/PS/topleft.png?raw=true) to be guessable by the scraper (ie the poker bot logs " - table - DEBUG - Top left corner found"))
 
 - save it to ```/Poker/poker/tables/backgrounds/{TABLE_NAME}.png``` where TABLE_NAME depends on the table you want to edit (PS2, PS, SN, PP)
 
