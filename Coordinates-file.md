@@ -49,7 +49,7 @@ python 1-create_svg_from_coordinates.py
 #### 3) test the scraper results
 
 ```sh
-python 3-scrapingTester.py
+python 2-scrapingTester.py
 ```
 - If the zones extracted by the scraper are incorrect, move the stuff again in the .svg files
 
@@ -57,5 +57,5 @@ python 3-scrapingTester.py
 #### 4) Save the edited coordinates back to the `coordinates.json` file
 
 ```sh
-python 2-save_svg_back_to_coordinates.py
+python 3-save_svg_back_to_coordinates.py
 ```
