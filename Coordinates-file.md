@@ -43,7 +43,7 @@ python 1-create_svg_from_coordinates.py
 
 - edit the coordinates file(s) created in `/Poker/poker/tables/templates/*.svg` with [inkscape](https://inkscape.org/fr/release/)
 
-- You can then move and scale the element groups of the svg files with inkscape, it doesn't matter if the text is also scaled.
+- You can then move and scale the element groups of the svg files with inkscape, it doesn't matter if the text is also scaled. If you delete a foreground element to edit the ones behind, it won't delete the element in `coordinates.json` file, it's coordinates just won't be updated.
 >You may want to change the image in background in order to visualize all the elements. Hit `Edit -> xml editor` in inkscape. In the xml view, click on the group with `id="background"`, edit the `xlink:href` value and set it to your background image path.
  
 #### 3) test the scraper results
