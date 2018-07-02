@@ -15,6 +15,8 @@ If you want the python version, install 64 bit anaconda3 from here: https://www.
 Then create a virtual environment with the environment.yml file that is included in this git repo:
 `conda env create -f environment.yml -n poker_venv`
 
+Install tesseract binaries and add them to the path from here: https://github.com/UB-Mannheim/tesseract/wiki
+
 The current version is compatible with Windows. Make sure that you don't use any dpi scaling, Otherwise the tables won't be recognized. 
 
 It is important you put the Poker software in a virtual machine otherwise your account will get blocked. You can download virtualbox for free. Install Windows in it and then download the PartyPoker or PokerStars software in it. Run the bot outside of this virtual machine. As it works with image recognition make sure to not obstruct the view to the Poker software.
