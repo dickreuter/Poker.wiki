@@ -1,1 +1,0 @@
-There is a lot to be done. Please check this site for suggestions how you can help: https://github.com/dickreuter/Poker/projects
