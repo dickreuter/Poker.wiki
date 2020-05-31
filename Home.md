@@ -1,4 +1,4 @@
-## Welcome to Nicolas Dickreuter's Python Pokerbot
+## Welcome to DeepMind Python Pokerbot
 
 Please note that the table scraping needs updating as the layouts have 
 changed on both pokerstars and partypoker. Also, to train the bot I have started a new project here:
