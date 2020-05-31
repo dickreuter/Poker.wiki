@@ -2,12 +2,18 @@ You can teach the bot new tables.
 
 The steps are as follows:
 
-1. Click on table setup
-2. Open the poker client next to it, make sure it's not dpi scaled
-3. Click on Take Screenshot
-4. Mark a top left corner by clicking on the top left corner of the top left corner, then on the bottom right of the top left corner icon of the window. It will appear in the selection window and you can then save it by clicking on the "mark new top left corner". Make sure to only do this at the beginning. From now on, the top left corner is used as a reference point for everything else.
-5. Mark all the other items, including all the cards and click on the corresponding button to save it.
+* Open the pokerbot and click on table setup to open the window that helps you create new tables.
+* Open the poker client next to it, make sure it's not dpi scaled, so the pokerbot can take screenshots. 
 
-Important:
-* When marking the cards, only select a very small part of it, so that it is always the same. Only select the number/letter and the suit, not the full card
-* The same applies to all other items. The more narrow you can make the selection, the better.
+* Start with creating a new template, you can do this by entering a name for your template, for example Pokerstars 1-2 zoom poker. Click on 'Blank new'.
+
+* Now the first think you want to do is to take a screenshot of the pokerstars window with the table. You can do this by pressing on the Take screenshot button. You should not see in the lower window a full screenshot of what is on your screen.
+
+* The first step is now to mark the top left corner of the poker tables window, which will be the point of reference for everything else that will follow. To mark the top left corner, you need to mark it by first clicking on the top left part of it and then on the right lower part of it. once you have done this, it will appear in the second window. You can save it by clicking on the "save newly selected top left corner" button.
+
+* Now you can crop it by pressing on the crop from top left corner button. This will discard most of the screenshot and only keep the screenshot from the top left corner and everything a few hundred pixels to the right of it and below.
+
+* Next you will want to mark everything else in the window. Start with the Buttons search area. You can do this again by clicking on the top left area of the buttons and then on the bottom right area of where the buttons appear. Once you are happy with the selection, click on the "Buttons search area". 
+
+* If you hover over the buttons, you will get a more detailed description of what you need to pay attention to.
+* Note that you will need to take many screenshots, crop them (don't select the top left corner again, as this you should only do once), instead load it and then crop the image. After that make your selection of the different images and save them by pressing on the corresponding button. You'll need to teach it every card and every button etc.
