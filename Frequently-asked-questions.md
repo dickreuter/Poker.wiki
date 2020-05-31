@@ -5,7 +5,7 @@
 * In Partypoker, when you open the table, choose table options and then choose **back to default size** to make sure the table is in default size.
 
 ### What about Pokerstars?
-* You can add new tables by clicking on the table setup button
+* You can add new tables by clicking on the table setup button. Please read the corresponding wiki section to that contains a video explaining how it can be done.
 
 ### Errors related to the virtual machine
 * Go to setup and choose direct mouse control.
