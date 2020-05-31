@@ -1,16 +1,14 @@
 ## Welcome to DeepMind Python Pokerbot
 
-Please note that the table scraping needs updating as the layouts have 
-changed on both pokerstars and partypoker. Also, to train the bot I have started a new project here:
-https://github.com/dickreuter/neuron_poker. The goal is to train agents by
-playing against each other. Please contribute by creating a new Agent.
+New version now available that can learn new tables. Teach it any poker client!
 
 This pokerbot plays automatically on Pokerstars and Partypoker. It works with image recognition, montecarlo simulation and a basic genetic algorithm. The mouse is moved automatically and the bot can play for hours. The binary installer can be downloaded from here: https://sourceforge.net/projects/partypoker-pokerstars-pokerbot/. It will automatically download the latest version of the bot.
 
-You are welcome to contribute to this project in any shape or form (improving the software, doing data analysis, improving the GUI (based on Qt5 designer)). You can create an anaconda virtual environment with the conda env create -f environment.yml -n poker_venv.
-
-The bot has currently been tested with partypoker Supersonic3 table and should also work with 6 player zoom poker on pokerstars. Fake money tables are not supported.
+The bot has currently been tested with partypoker Fast forward $1-$2 table and should also work with 6 player zoom poker on pokerstars. Fake money tables are not supported, but could be added, as the layout is slightly different.
 
 For a start please read the [setup instructions](https://github.com/dickreuter/Poker/wiki/Setup-instructions).
 
 ![](https://github.com/dickreuter/Poker/blob/master/wiki/fullscreen1.png?raw=True)
+
+If you're interested in machine learning, you may also want to have a look at this poker simulator, playing against itself to learn how to play:
+https://github.com/dickreuter/neuron_poker
