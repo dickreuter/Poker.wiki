@@ -1,5 +1,8 @@
 You can teach the bot new tables. 
 
+This video is a short illustration:
+https://www.dropbox.com/s/txpbtsi1drncq4x/20200531_194837.mp4?dl=0
+
 The steps are as follows:
 
 * Open the pokerbot and click on table setup to open the window that helps you create new tables.
