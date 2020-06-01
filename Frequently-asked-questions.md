@@ -1,3 +1,6 @@
+Please refer to the main readme file on this page:
+https://github.com/dickreuter/Poker
+
 ### Why is the bot not working?
 * It only works on windows currently
 * It only works with fast forward games with real money on PartyPoker. Use the Supersonic3 table for Partypoker or McNaught table in Pokerstars
